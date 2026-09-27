@@ -15,6 +15,20 @@ export const HOME_NEWS_HOME_LIMIT = 3;
 // Edit this list to control both the homepage News panel and /news history page.
 export const homeNewsItems: HomeNewsItem[] = [
   {
+    id: "one-new-paper-accepted-by-neurips-2026-03",
+    title: "One new paper about AIDAI accepted by NeurIPS 2026",
+    publishedOn: "2026-09-27",
+    summary: "YangsAI has one new paper about AIDAI accepted by NeurIPS 2026.",
+    body: [
+      "Our latest research on neural architecture discovery has been accepted by NeurIPS 2026.",
+      "This paper introduces GraDE, a graph diffusion estimator for frequent subgraph discovery in neural architectures.",
+      "The paper focuses on advancing the understanding and capabilities of AIDAI research.",
+      "We look forward to presenting our work at the conference.",
+    ],
+    ctaLabel: "View Paper",
+    ctaHref: "/research/papers/#grade-graph-diffusion-estimator",
+  },
+  {
     id: "probing-memes-platform-launch-2026-03",
     title: "Probing Memes evaluation platform launched",
     publishedOn: "2026-03-11",

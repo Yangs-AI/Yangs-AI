@@ -35,6 +35,10 @@ export const venueCatalog = {
     fullName: "BenchCouncil International Symposium On Evaluatology: Evaluation Science and Engineering",
     aliases: ["Bench"],
   },
+  NeurIPS: {
+    fullName: "Conference on Neural Information Processing Systems",
+    aliases: ["NeurIPS"],
+  },
   Other: {
     fullName: "Other / Unspecified Venue",
     aliases: ["Other", "Unknown", "Unspecified"],
