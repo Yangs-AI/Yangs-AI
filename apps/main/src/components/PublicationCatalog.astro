@@ -432,7 +432,7 @@ const normalizeFilterValue = (value: string) =>
                             </a>
                           ) : null}
 
-                          {!item.preprintUrl && !item.otherUrl && item.paperUrl ? (
+                          {item.paperUrl ? (
                             <a
                               href={item.paperUrl}
                               target="_blank"

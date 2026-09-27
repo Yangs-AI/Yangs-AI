@@ -33,6 +33,33 @@ export interface PaperEntry {
 // Keep this list as the single source of truth for paper pages.
 export const papers: PaperEntry[] = [
   {
+    id: "grade-graph-diffusion-estimator",
+    title: "GraDE: A Graph Diffusion Estimator for Frequent Subgraph Discovery in Neural Architectures",
+    venue: "NeurIPS",
+    publishedOn: "2026-09",
+    authors: [
+      { name: "Yikang Yang", isFirstAuthor: true },
+      { name: "Zhengxin Yang", isCorrespondingAuthor: true },
+      { name: "Minghao Luo" },
+      { name: "Luzhou Peng" },
+      { name: "Hongxiao Li" },
+      { name: "Wanling Gao" },
+      { name: "Lei Wang" },
+      { name: "Jianfeng Zhan" },
+    ],
+    preprintUrl: "https://arxiv.org/abs/2602.03257",
+    paperUrl: "https://openreview.net/forum?id=xDozosGMuJ",
+    bibtex: `@inproceedings{
+yangsai2026grade,
+title={Gra{DE}: A Graph Diffusion Estimator for Frequent Subgraph Discovery in Neural Architectures},
+author={Yikang Yang and Zhengxin Yang and Minghao Luo and Luzhou Peng and Hongxiao Li and Wanling Gao and Lei Wang and Jianfeng Zhan},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+year={2026},
+url={https://openreview.net/forum?id=xDozosGMuJ}
+}`,
+    selected: true,
+  },
+  {
     id: "when-ai-designs-ai",
     title: "When AI Designs AI: Innovation or Imitation?",
     venue: "Preprint",
@@ -55,32 +82,6 @@ export const papers: PaperEntry[] = [
       archivePrefix={arXiv},
       primaryClass={cs.AI},
       url={https://arxiv.org/abs/2608.17471}, 
-}`,
-    selected: true,
-  },
-  {
-    id: "grade-graph-diffusion-estimator",
-    title: "GraDE: A Graph Diffusion Estimator for Frequent Subgraph Discovery in Neural Architectures",
-    venue: "NeurIPS",
-    publishedOn: "2026-09",
-    authors: [
-      { name: "Yikang Yang", isFirstAuthor: true },
-      { name: "Zhengxin Yang", isCorrespondingAuthor: true },
-      { name: "Minghao Luo" },
-      { name: "Luzhou Peng" },
-      { name: "Hongxiao Li" },
-      { name: "Wanling Gao" },
-      { name: "Lei Wang" },
-      { name: "Jianfeng Zhan" },
-    ],
-    preprintUrl: "https://openreview.net/forum?id=xDozosGMuJ",
-    bibtex: `@inproceedings{
-yangsai2026grade,
-title={Gra{DE}: A Graph Diffusion Estimator for Frequent Subgraph Discovery in Neural Architectures},
-author={Yikang Yang and Zhengxin Yang and Minghao Luo and Luzhou Peng and Hongxiao Li and Wanling Gao and Lei Wang and Jianfeng Zhan},
-booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
-year={2026},
-url={https://openreview.net/forum?id=xDozosGMuJ}
 }`,
     selected: true,
   },
