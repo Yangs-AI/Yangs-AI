@@ -1,7 +1,7 @@
 ---
 name: "Yikang Yang"
 role: "Research Member"
-summary: "Focuses on AIDAI and graph diffusion models."
+summary: "Focuses on AIDAI, graph diffusion models and AI for Weather Prediction."
 periodAtLab:
   start: "2024-09-01"
 memberType: "student"
@@ -39,14 +39,14 @@ extraPublications:
 order: 1
 avatar: "/images/team/yang-yikang.jpg"
 email: "yangyikang23s@ict.ac.cn"
-updatedOn: "2026-03-11"
+updatedOn: "2026-12-04"
 ---
 
 ## About Me
 
-I am currently a Ph.D. student at the Institute of Computing Technology, Chinese Academy of Sciences.
-I am supervised by Prof. Jianfeng Zhan and Dr. Zhengxin Yang.
-My research focuses on AI-designed AI, exploring how artificial intelligence can automate the creation of models, algorithms, and systems. 
+I am currently a Ph.D. student at the Institute of Computing Technology, Chinese Academy of Sciences, supervised by Prof. Jianfeng Zhan and Dr. Zhengxin Yang.
+
+My research focuses on Artificial Intelligence Designed Artificial Intelligence, exploring how artificial intelligence can automate the creation of models, algorithms, and systems. 
 Currently, I am applying this paradigm to weather forecasting, aiming to build more capable, AI-driven prediction systems.
 I also study graph diffusion models, with an interest in modeling graph-structured data and uncovering underlying structural patterns.
 
